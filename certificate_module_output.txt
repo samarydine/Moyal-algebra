@@ -1,0 +1,3 @@
+inconnues 45, equations 56
+reste de la matrice identite modulo S (0 = aucune solution pour h<>0) :
+0
